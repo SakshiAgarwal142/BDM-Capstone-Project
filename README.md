@@ -32,7 +32,7 @@ The analysis is built on over **3,400 transactions** collected directly from the
 
 The raw data was messy, as manual records usually are. It was cleaned and standardised in Excel and with Pandas, and new fields such as profit, profit margin and payment status were engineered so the analysis could go beyond revenue and ask where the business was truly profitable.
 
-> **On confidentiality:** the raw transaction data, customer-level records and the owner's signed consent documents are **not** included in this public repository. They were provided under a signed confidentiality agreement for exclusive academic use and remain the private property of S.S. Enterprises. This repository shares only the written analysis, aggregate charts and non-sensitive context.
+> **On confidentiality:** the raw transaction data, customer-level records, the Power BI files and analysis workbooks that embed that data, and the owner's signed consent documents are **not** included in this public repository. They were provided under a signed confidentiality agreement for exclusive academic use and remain the private property of S.S. Enterprises. This repository shares only the written analysis, aggregate charts and non-sensitive context.
 
 ## Methods
 
@@ -42,9 +42,9 @@ The raw data was messy, as manual records usually are. It was cleaned and standa
 
 Tools: Python (Pandas, statsmodels, Matplotlib), Microsoft Excel, and Power BI for the dashboards.
 
-![Seasonal demand forecast (SARIMA)](docs/seasonal-demand-forecast.png)
+![Seasonal demand forecast (SARIMA)](analysis/seasonal-demand-forecast.png)
 
-![Pareto analysis of product profit](docs/pareto-product-profit.png)
+![Pareto analysis of product profit](analysis/pareto-product-profit.png)
 
 ## Key Findings
 
@@ -68,10 +68,10 @@ reports/
   Stage2_Midterm_Report.pdf                  Mid-term report
   Stage3_Final_Report.pdf                    Final report (full analysis and recommendations)
   A-BDM-Capstone-Project-Presentation.pptx   Project presentation deck
-docs/
+analysis/
   seasonal-demand-forecast.png               SARIMA seasonal demand forecast
+  sales-forecast.png                         Retail monthly sales forecast vs. history
   pareto-product-profit.png                  Pareto (80/20) analysis of product profit
-code/
   forecast_seasonal_demand.py                SARIMA seasonal-demand forecasting script
 field-visit/                                 Photos from the on-site visit (shop, godown, stock, festive goods)
 recognition/
@@ -88,8 +88,7 @@ recognition/
 
 ### Supporting material
 
-- Charts: [seasonal demand forecast](docs/seasonal-demand-forecast.png) and [Pareto product-profit analysis](docs/pareto-product-profit.png)
-- Code: [SARIMA forecasting script](code/forecast_seasonal_demand.py)
+- [Analysis](analysis): aggregate charts ([seasonal demand forecast](analysis/seasonal-demand-forecast.png), [retail sales forecast](analysis/sales-forecast.png), [Pareto product-profit](analysis/pareto-product-profit.png)) and the [SARIMA forecasting script](analysis/forecast_seasonal_demand.py)
 - [Field-visit photos](field-visit) of the shop, godown, stock and festive goods
 - Recognition: [Best Course Project certificate](recognition/best-course-project-certificate.png) and [Best Capstone Project Award nomination email](recognition/best-capstone-nomination-email.png)
 
