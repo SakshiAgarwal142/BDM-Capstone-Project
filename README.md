@@ -4,7 +4,7 @@ Business Data Management (BDM) Capstone Project, IIT Madras BS in Data Science a
 
 > **Awarded Best Course Project for Business Data Management**, IIT Madras BS Degree Program (September 2025 term), and nominated for the Best Capstone Project Award.
 
-![Best Course Project for Business Data Management certificate](recognition/certificate.png)
+![Best Course Project for Business Data Management certificate](recognition/best-course-project-certificate.png)
 
 The project was also nominated by the course faculty for the Best Capstone Project Award. The nomination email is included below. The names and roll numbers of the other nominated students have been hidden out of respect for their privacy.
 
@@ -75,7 +75,7 @@ code/
   forecast_seasonal_demand.py                SARIMA seasonal-demand forecasting script
 field-visit/                                 Photos from the on-site visit (shop, godown, stock, festive goods)
 recognition/
-  Best_Course_Project_Certificate.pdf        "Best Course Project for BDM" award certificate
+  best-course-project-certificate.png        "Best Course Project for BDM" award certificate
   best-capstone-nomination-email.png         Best Capstone Project Award nomination email (other students' names hidden)
 ```
 
@@ -91,7 +91,7 @@ recognition/
 - Charts: [seasonal demand forecast](docs/seasonal-demand-forecast.png) and [Pareto product-profit analysis](docs/pareto-product-profit.png)
 - Code: [SARIMA forecasting script](code/forecast_seasonal_demand.py)
 - [Field-visit photos](field-visit) of the shop, godown, stock and festive goods
-- Recognition: [Best Course Project certificate](recognition/Best_Course_Project_Certificate.pdf) and [Best Capstone Project Award nomination email](recognition/best-capstone-nomination-email.png)
+- Recognition: [Best Course Project certificate](recognition/best-course-project-certificate.png) and [Best Capstone Project Award nomination email](recognition/best-capstone-nomination-email.png)
 
 ## About
 
