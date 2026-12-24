@@ -44,8 +44,6 @@ Tools: Python (Pandas, statsmodels, Matplotlib), Microsoft Excel, and Power BI f
 
 ![Seasonal demand forecast (SARIMA)](analysis/seasonal-demand-forecast.png)
 
-![Pareto analysis of product profit](analysis/pareto-product-profit.png)
-
 ## Key Findings
 
 - **Dead stock of about ₹2,90,520** is locked in unsold seasonal inventory, with high-revenue festivals like Diwali among the biggest contributors.
@@ -60,6 +58,34 @@ Tools: Python (Pandas, statsmodels, Matplotlib), Microsoft Excel, and Power BI f
 - **Strategic (one quarter):** rebalance the seasonal budget away from low-margin, high-waste Diwali stock towards higher-margin festivals such as Republic Day, Makar Sankranti and the rainy season; cut orders for the top dead-stock "profit killers."
 - **Retail:** move to a two-tier, value-based customer strategy that nurtures high-value patrons, and replace the flat 15% rule with differentiated pricing on premium and in-demand products.
 
+## Analysis
+
+The dashboards and deeper analysis were built in Power BI and Excel on the owner's ledgers. Because those files embed customer-level records, this repository shares the analysis as aggregate charts instead, with no individual customer, client or dealer named.
+
+**Seasonal demand and the "Diwali Trap"**
+
+![Profit margin by festival](analysis/festival-profit-margin.png)
+
+![Year-on-year festival revenue](analysis/festival-yoy-growth.png)
+
+![Top dead-stock products](analysis/dead-stock-products.png)
+
+**Credit and the dealership**
+
+![Credit concentration and risk mix](analysis/credit-risk-overview.png)
+
+![Dealership revenue by category](analysis/dealership-category-revenue.png)
+
+**Retail profitability**
+
+![Pareto analysis of product profit](analysis/pareto-product-profit.png)
+
+![Retail value vs. visit frequency](analysis/retail-value-vs-frequency.png)
+
+![Top retail products by profit](analysis/retail-top-products.png)
+
+![Retail monthly sales forecast](analysis/sales-forecast.png)
+
 ## Repository Structure
 
 ```
@@ -70,8 +96,15 @@ reports/
   A-BDM-Capstone-Project-Presentation.pptx   Project presentation deck
 analysis/
   seasonal-demand-forecast.png               SARIMA seasonal demand forecast
-  sales-forecast.png                         Retail monthly sales forecast vs. history
+  festival-profit-margin.png                 Profit margin by festival (the "Diwali Trap")
+  festival-yoy-growth.png                    Year-on-year festival revenue
+  dead-stock-products.png                    Top dead-stock products by locked-in value
+  credit-risk-overview.png                   B2B credit concentration and risk mix
+  dealership-category-revenue.png            Dealership revenue by product category
   pareto-product-profit.png                  Pareto (80/20) analysis of product profit
+  retail-value-vs-frequency.png              Retail customer value vs. visit frequency
+  retail-top-products.png                    Top retail products by profit
+  sales-forecast.png                         Retail monthly sales forecast vs. history
   forecast_seasonal_demand.py                SARIMA seasonal-demand forecasting script
 field-visit/                                 Photos from the on-site visit (shop, godown, stock, festive goods)
 recognition/
@@ -88,7 +121,7 @@ recognition/
 
 ### Supporting material
 
-- [Analysis](analysis): aggregate charts ([seasonal demand forecast](analysis/seasonal-demand-forecast.png), [retail sales forecast](analysis/sales-forecast.png), [Pareto product-profit](analysis/pareto-product-profit.png)) and the [SARIMA forecasting script](analysis/forecast_seasonal_demand.py)
+- [Analysis](analysis): the full set of aggregate charts (shown in the [Analysis](#analysis) section above) and the [SARIMA forecasting script](analysis/forecast_seasonal_demand.py)
 - [Field-visit photos](field-visit) of the shop, godown, stock and festive goods
 - Recognition: [Best Course Project certificate](recognition/best-course-project-certificate.png) and [Best Capstone Project Award nomination email](recognition/best-capstone-nomination-email.png)
 
