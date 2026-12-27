@@ -10,6 +10,10 @@ The project was also nominated by the course faculty for the Best Capstone Proje
 
 ![Best Capstone Project Award nomination email](recognition/best-capstone-nomination-email.png)
 
+The project was graded **S** with a course score of **90 / 100** (T3-2025 term).
+
+![Business Data Management project course grade S, score 90 out of 100](recognition/course-grade.png)
+
 This project is a data-driven diagnosis of a real retail and B2B dealership business, **S.S. Enterprises** in Latehar, Jharkhand. The owner runs the store largely on intuition and manual record-keeping, and the analysis turns roughly three months of his own ledgers into a clear picture of where the business is losing money and what to do about it.
 
 ## Business Context
@@ -110,6 +114,7 @@ field-visit/                                 Photos from the on-site visit (shop
 recognition/
   best-course-project-certificate.png        "Best Course Project for BDM" award certificate
   best-capstone-nomination-email.png         Best Capstone Project Award nomination email (other students' names hidden)
+  course-grade.png                           Course result: Grade S, score 90/100 (T3-2025)
 ```
 
 ### Reports
