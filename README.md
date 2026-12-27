@@ -14,6 +14,10 @@ The project was graded **S** with a course score of **90 / 100** (T3-2025 term).
 
 ![Business Data Management project course grade S, score 90 out of 100](recognition/course-grade.png)
 
+All project stages (proposal, mid-term, final submission and viva) were approved and evaluated, and the capstone was completed with total marks 90 and grade S.
+
+![BDM Capstone project portal showing all stages approved and viva evaluated, completed with total marks 90 and grade S](recognition/project-dashboard.png)
+
 This project is a data-driven diagnosis of a real retail and B2B dealership business, **S.S. Enterprises** in Latehar, Jharkhand. The owner runs the store largely on intuition and manual record-keeping, and the analysis turns roughly three months of his own ledgers into a clear picture of where the business is losing money and what to do about it.
 
 ## Business Context
@@ -115,6 +119,7 @@ recognition/
   best-course-project-certificate.png        "Best Course Project for BDM" award certificate
   best-capstone-nomination-email.png         Best Capstone Project Award nomination email (other students' names hidden)
   course-grade.png                           Course result: Grade S, score 90/100 (T3-2025)
+  project-dashboard.png                      Project portal: all stages approved, completed with marks 90 and grade S
 ```
 
 ### Reports
